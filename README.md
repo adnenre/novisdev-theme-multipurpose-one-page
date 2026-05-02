@@ -36,7 +36,9 @@ This template is provided for demonstration/educational use. Replace the images 
 
 ---
 
-**Live Preview** – Open `index.html` with any static server.
+## License
+
+<a href=/LICENSE.txt target="_blank">MIT</a> license.
 
 ## Author
 
